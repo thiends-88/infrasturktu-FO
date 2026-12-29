@@ -20,7 +20,7 @@ Aplikasi web untuk pendataan infrastruktur fiber optik **per daerah/wilayah**. S
 | ODC | 576, 144, 96, 48, ODC/ODP 24 |
 | OTB | 6 CORE, 12 CORE, 24 CORE, 48 CORE |
 | JB | 48, 24, 12, 6 / Mini |
-| Kabel ADSS | ADSS 96/48/24/12 CORE, Figure-8 12/6 CORE |
+| Kabel ADSS | ADSS 96/48/24/12 CORE, Figure-8 12/6 CORE, ADSS Mini 12/24/48 CORE, Figure-8 24/48 CORE |
 
 > Item baru (OTB, JB 6 / Mini, ODC/ODP 24) otomatis ditambahkan ke daerah lama
 > dengan nilai 0 saat aplikasi dijalankan — tinggal diisi lewat menu **Input / Update**.
