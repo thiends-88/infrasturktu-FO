@@ -52,6 +52,11 @@ export const EQUIPMENT_DEFS: EquipmentItemDef[] = [
   { key: "adss_12", label: "ADSS 12 CORE", unit: "METER", category: "kabel_adss" },
   { key: "figure8_12", label: "FIGURE 8 12 CORE", unit: "METER", category: "kabel_adss" },
   { key: "figure8_6", label: "FIGURE 8 6 CORE", unit: "METER", category: "kabel_adss" },
+  { key: "adss_mini_12", label: "ADSS MINI 12 CORE", unit: "METER", category: "kabel_adss" },
+  { key: "adss_mini_24", label: "ADSS MINI 24 CORE", unit: "METER", category: "kabel_adss" },
+  { key: "adss_mini_48", label: "ADSS MINI 48 CORE", unit: "METER", category: "kabel_adss" },
+  { key: "figure8_24", label: "FIGURE 8 24 CORE", unit: "METER", category: "kabel_adss" },
+  { key: "figure8_48", label: "FIGURE 8 48 CORE", unit: "METER", category: "kabel_adss" },
 ];
 
 export const CATEGORY_LABELS: Record<EquipmentCategory, string> = {
